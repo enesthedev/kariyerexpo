@@ -1,8 +1,5 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset=".github/assets/logo-dark.svg">
-    <img src=".github/assets/logo.svg" alt="Kariyer Expo logo" width="160">
-  </picture>
+  <img src=".github/assets/logo.png" alt="Kariyer Expo logo" width="180">
 </p>
 
 <h1 align="center">Kariyer Expo</h1>
